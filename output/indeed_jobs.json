@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 12:27 UTC",
+  "scraped_at": "2026-11-29 12:35 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Jadeers",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Jadeers",
-      "title": "Financial Analyst - Profitability & P&L",
-      "location": "الرياض, S01, Saudi Arabia",
-      "url": "https://sa.indeed.com/viewjob?jk=9813e08741f401d8",
-      "direct_url": "",
-      "company_url": "https://sa.indeed.com/cmp/Jadeers",
-      "date_posted": "2026-11-29",
-      "description": "**Job Summary**\n\nWe are looking for an experienced Consultant, Profit Analysis & Consultancy to join the Finance team of a leading QSR company in Riyadh. The role provides consultancy and the right tools to operations leads to improve restaurant profitability, reporting to the Manager, Profit Analysis & Consultancy.\n\n**Key Responsibilities**\n\n**Profit Optimization – Review, Analysis & Consultancy**\n\n* Review the monthly detailed P&L and management reports of the assigned area to identify store-wise performance opportunities\n* Present identified opportunities to operations leads (Operations Managers, Operations Consultants & Store Managers) and agree on action plans to improve restaurant profitability\n* Follow up continuously on agreed action plans and provide the support needed to achieve them\n* Support the Manager, PAC in action planning for loss-making stores and in benchmarking to set internal standards\n* Run regular P&L workshops to build a culture of operating restaurants profitably without affecting customer satisfaction\n* Provide monthly P&L clarifications to operations leads\n\n**Reporting**\n\n* Provide timely, relevant, and accurate reporting and analysis of operational performance against historical results and approved budget to support profitable decision-making\n\n**Continuous Process Improvement**\n\n* Assist in reviewing and evaluating departmental processes to enhance efficiency and identify cost savings\n\n**Requirements**\n\n* Minimum 3 years of experience in a similar role specialized in performance analysis and consultancy\n* Professional certification: CIMA (UK) or CPA\n\n**Skills & Competencies**\n\n* Strong analytical and problem-solving skills\n* Excellent communication and presentation skills\n* Management skills and strong attention to detail\n* Proficiency in MS Office (Excel, PowerPoint, Word, Outlook)\n\nJob Type: Full-time\n\nPay: ﷼8,000.00 - ﷼13,000.00 per month\n\nWork Location: In person",
-      "salary": "$8000–$13k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "SAR",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
