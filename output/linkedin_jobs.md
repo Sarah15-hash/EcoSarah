@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Sarah Finance Roles
-*Last updated: 2026-11-30 03:38 UTC*
+*Last updated: 2026-12-01 05:56 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Risk Analyst 6 Month FTC](https://www.linkedin.com/jobs/view/4494666026/) — MUFG
+- 📍 **Location:** Saudi Arabia
+- 🕒 **Posted:** 2026-12-01
