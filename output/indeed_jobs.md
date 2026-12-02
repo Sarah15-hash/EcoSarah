@@ -1,6 +1,6 @@
 # 🟦 Indeed — Sarah Finance Roles
-*Last updated: 2026-12-01 06:07 UTC*
+*Last updated: 2026-12-02 13:14 UTC*
 
-**0 new role(s)** since last run · 3 total in last 24h
+**0 new role(s)** since last run · 0 total in last 24h
 
 No new roles since the last run.
