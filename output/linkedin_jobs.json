@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-06 04:05 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-06 12:36 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Estithmar Holding",
+      "title": "Associate Financial Analyst",
+      "location": "New Cairo, Cairo, Egypt",
+      "url": "https://www.linkedin.com/jobs/view/4498003011/",
+      "date_posted": "2026-12-06",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Estithmar Holding",
+      "title": "Associate Financial Analyst",
+      "location": "New Cairo, Cairo, Egypt",
+      "url": "https://www.linkedin.com/jobs/view/4498003011/",
+      "date_posted": "2026-12-06",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ]
 }
