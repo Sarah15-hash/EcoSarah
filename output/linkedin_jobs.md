@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Sarah Finance Roles
-*Last updated: 2026-12-08 04:36 UTC*
+*Last updated: 2026-12-09 01:24 UTC*
 
 **0 new role(s)** since last run · 0 total in last 1h
 
