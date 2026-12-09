@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-09 01:24 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-09 13:35 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Al-Futtaim",
+      "title": "Sinyar Graduate Program | Financial Analyst | Retail",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4483558438/",
+      "date_posted": "2026-12-09",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Al-Futtaim",
+      "title": "Sinyar Graduate Program | Financial Analyst | Retail",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4483558438/",
+      "date_posted": "2026-12-09",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ]
 }
