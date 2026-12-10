@@ -5122,3 +5122,4 @@
 {"job_count": 1, "run_attempt": "1", "run_id": "48312559506", "timestamp": "2026-12-09T13:36:15Z", "workflow": "indeed"}
 {"job_count": 1, "run_attempt": "1", "run_id": "48314560063", "timestamp": "2026-12-09T13:39:03Z", "workflow": "indeed"}
 {"job_count": 1, "run_attempt": "1", "run_id": "48330443305", "timestamp": "2026-12-09T15:09:54Z", "workflow": "linkedin"}
+{"job_count": 0, "run_attempt": "1", "run_id": "48481782483", "timestamp": "2026-12-10T05:56:49Z", "workflow": "linkedin"}
