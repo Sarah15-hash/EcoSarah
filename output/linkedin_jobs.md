@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Sarah Finance Roles
-*Last updated: 2026-12-10 05:56 UTC*
+*Last updated: 2026-12-11 07:46 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Geopolitical Risk Analyst (Remote)](https://www.linkedin.com/jobs/view/4501322487/) — Crewlia
+- 📍 **Location:** United Arab Emirates
+- 🕒 **Posted:** 2026-12-11
