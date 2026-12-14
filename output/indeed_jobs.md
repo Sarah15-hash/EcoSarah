@@ -1,6 +1,11 @@
 # 🟦 Indeed — Sarah Finance Roles
-*Last updated: 2026-12-13 06:07 UTC*
+*Last updated: 2026-12-14 05:52 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new roles since the last run.
+### [Sr. Portfolio Manager - Dubai Real Estate (Off Plan)](https://ae.indeed.com/viewjob?jk=0824599507a25309) — The SKG Real Estate Brokers LLC
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $8500/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-13

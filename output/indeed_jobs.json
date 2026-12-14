@@ -1,7 +1,45 @@
 {
-  "scraped_at": "2026-12-13 06:07 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-14 05:52 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "The SKG Real Estate Brokers LLC",
+      "title": "Sr. Portfolio Manager - Dubai Real Estate (Off Plan)",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=0824599507a25309",
+      "direct_url": "",
+      "company_url": "https://ae.indeed.com/cmp/The-Skg-Real-Estate-Brokers-LLC",
+      "date_posted": "2026-12-13",
+      "description": "Join our growing team in Dubai’s booming real estate market! We’re looking for ambitious, self-driven, and target-oriented individuals who are ready to build a successful career with unlimited earning potential.\n\n**What You’ll Do:**\n\n* Assist clients in buying & selling off-plan properties\n* Build strong client relationships\n* Stay updated with Dubai real estate trends\n\n**Requirements:**\n\n* 1-2 years of sales/real estate experience\n* Strong communication & negotiation skills\n* Self-motivated and result-driven\n* English fluency (Hindi language is plus)\n\n**What We Offer:**\n\n* Fixed salary + attractive commission\n* Marketing & admin support\n* Professional work environment\n* Career growth opportunities\n\nSend your updated CV on **+971 55 427 8439**\n\nPay: Up to AED8,500.00 per month\n\nWork Location: In person",
+      "salary": "$8500/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "AED",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "The SKG Real Estate Brokers LLC",
+      "title": "Sr. Portfolio Manager - Dubai Real Estate (Off Plan)",
+      "location": "Dubai, DU, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=0824599507a25309",
+      "direct_url": "",
+      "company_url": "https://ae.indeed.com/cmp/The-Skg-Real-Estate-Brokers-LLC",
+      "date_posted": "2026-12-13",
+      "description": "Join our growing team in Dubai’s booming real estate market! We’re looking for ambitious, self-driven, and target-oriented individuals who are ready to build a successful career with unlimited earning potential.\n\n**What You’ll Do:**\n\n* Assist clients in buying & selling off-plan properties\n* Build strong client relationships\n* Stay updated with Dubai real estate trends\n\n**Requirements:**\n\n* 1-2 years of sales/real estate experience\n* Strong communication & negotiation skills\n* Self-motivated and result-driven\n* English fluency (Hindi language is plus)\n\n**What We Offer:**\n\n* Fixed salary + attractive commission\n* Marketing & admin support\n* Professional work environment\n* Career growth opportunities\n\nSend your updated CV on **+971 55 427 8439**\n\nPay: Up to AED8,500.00 per month\n\nWork Location: In person",
+      "salary": "$8500/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "AED",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
