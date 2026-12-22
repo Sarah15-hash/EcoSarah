@@ -1,9 +1,16 @@
 # 🟦 Indeed — Sarah Finance Roles
-*Last updated: 2026-12-22 10:48 UTC*
+*Last updated: 2026-12-22 21:01 UTC*
 
-**1 new role(s)** since last run · 2 total in last 24h
+**2 new role(s)** since last run · 3 total in last 24h
 
-### [Financial Analyst](https://ae.indeed.com/viewjob?jk=5a3b6f31c3de8753) — Firstcity Medical Center
-- 📍 **Location:** Abu Dhabi, AZ, United Arab Emirates
+### [Credit Analyst – Trade Credit Insurance](https://ae.indeed.com/viewjob?jk=61bc7e0a5d1ece52) — NATIONAL GENERAL INSURANCE CO (PSC)
+- 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Risk Analyst](https://ae.indeed.com/viewjob?jk=bed2c93d5389d648) — Vintage Grand Hotel
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $7000/mo
+- **Work mode:** On-site
+- **Job type:** contract
 - 🕒 **Posted:** 2026-12-22
