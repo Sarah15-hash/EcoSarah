@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 22:47 UTC",
+  "scraped_at": "2026-12-22 03:31 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Etihad Airways",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Etihad Airways",
-      "title": "Financial Analyst - UAE National Only",
-      "location": "Abu Dhabi, AZ, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=db4f0623d0b27717",
-      "direct_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000168196999-financial-analyst-uae-national-only-",
-      "company_url": "https://ae.indeed.com/cmp/Etihad-Airways",
-      "date_posted": "2026-12-21",
-      "description": "**Job Description**\n-------------------\n\nWe are looking for a **UAE National** junior finance professional to join our Financial Planning & Strategy team!\n\nProvides high-quality financial analysis, reporting and insight to support informed decisions. The role owns the recurring reports and analyses of the assigned portfolio, and the processes and tools behind them.\n\nTogether with peers, the role implements the team’s automation and process improvement initiatives to automate reporting, streamline financial data analysis, and improve the efficiency and accuracy of performance tracking.\n\n**Accountabilities**\n\n  \n\n* Build deep knowledge of the cost drivers, processes, tools and data analyzed; prepare and disseminate actuals vs. budget and forecast reports, explaining variances by key cost driver (with driver reports where relevant).\n* Prepare the monthly performance review presentation vs. budget and prior year, aligning beforehand with the line manager and business stakeholders.\n* Track the status and impact of profit improvement initiatives with business areas, flagging issues to leadership.\n* Conduct cost deep dives, with line manager support, to understand cost drivers and identify improvement initiatives.\n* Provide relevant KPIs to the line manager and Corporate Strategy.\n* Work with Financial Reporting & Control so monthly financials reflect accurate actuals, including estimating and tracking accruals.\n* Help prepare the annual budget and quarterly forecasts for supported business areas with the line manager (templates, review materials, consolidation, presentations, system updates, distribution) and estimate the impact of profit improvement initiatives.\n* Continuously improve and automate reporting, analysis and forecasting processes (e.g., Databricks, Excel, Think-cell, PowerPoint), removing redundancy and focusing on value-add metrics.\n* Improve existing budget and forecast models and submission templates.\n* Promote AI use across the team by identifying case studies, prototyping solutions and rolling them out independently or with the Finance Analytics team.\n\nClosing Date: 9th January 2027\n\n**Qualifications**\n------------------\n\n* Bachelor’s degree in Finance, Accounting, Economics, Business, Computer Science or related field. Working towards a professional qualification such as CMA, ACCA, MBA, CPA or equivalent preferred\n* 2+ years relevant work experience, as financial analyst or related financial systems and reporting\n* Preference for experience in finance roles related to the supported business areas\n* Experience with ERP systems, underlying processes and resulting reports\n* Experience with Databricks, AI tools and Python (or similar) is a plus\n* English: fluent written and spoken is required; additional languages will be a plus\n* Strong written and verbal communication skills, with the ability to explain financial results clearly to non-finance stakeholders\n* Problem solving and critical thinking mindset\n* **Expertise in building complex finance (excel or related) models**\n\n**Additional Information**\n--------------------------\n\n**Recruitment Process**\n\nThe recruitment process for this position will involve the following steps:\n\n  \n\n* Shortlisted applicants will be invited to completed a recorded video interview via our third-party platform HireVue. This interview will allow you to record your responses to a range of questions related to the position and will allow you to demonstrate your knowledge and experience in a way that just your CV alone would not be able to. It also ensures fairness for you and all candidates, as all of our shortlisted candidates are asked the same questions and assessed on their responses.\n* After a review of completed video interviews, shortlisted candidates will be invited to an initial technical interview with the hiring manager.\n* Finalists may be invited to a follow-up interview if required\n* All candidates will be notified as to the status of their application as soon as is possible.\n\nEtihad Airways is more than the UAE’s national airline - we’re shaping the future of global aviation. From our hub in Abu Dhabi, we connect people across continents and cultures, while driving our “Journey 2030” ambition to double our fleet, expand our network and grow our people for a new era of excellence. Join us and become part of a vision where the world is your workplace and extraordinary experiences take flight.\n\nTo learn more visit www.etihad.com\n\n**Recruitment Fraud Alert**  \nBeware of fraudulent job offers from individuals or organizations claiming to represent the Etihad group. We will never ask for personal information, bank details, or payment during the recruitment process. Interviews are conducted face-to-face or via video/telephone before any formal offer. If you are asked for money, please treat it as fraudulent.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
