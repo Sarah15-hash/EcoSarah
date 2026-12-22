@@ -1,6 +1,9 @@
 # 🟦 Indeed — Sarah Finance Roles
-*Last updated: 2026-12-22 04:09 UTC*
+*Last updated: 2026-12-22 10:48 UTC*
 
-**0 new role(s)** since last run · 1 total in last 24h
+**1 new role(s)** since last run · 2 total in last 24h
 
-No new roles since the last run.
+### [Financial Analyst](https://ae.indeed.com/viewjob?jk=5a3b6f31c3de8753) — Firstcity Medical Center
+- 📍 **Location:** Abu Dhabi, AZ, United Arab Emirates
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22

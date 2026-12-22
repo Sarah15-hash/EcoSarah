@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 04:09 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-22 10:48 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Etihad Airways",
@@ -20,7 +20,44 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Indeed"
+    },
+    {
+      "company": "Firstcity Medical Center",
+      "title": "Financial Analyst",
+      "location": "Abu Dhabi, AZ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=5a3b6f31c3de8753",
+      "direct_url": "",
+      "company_url": "https://ae.indeed.com/cmp/Firstcity-Medical-Center",
+      "date_posted": "2026-12-22",
+      "description": "**WE ARE HIRING – FINANCIAL ANALYST**\n\n**Pure Care Medical Centre** is looking for a Financial Analyst on a **Temporary / Part-Time** basis.\n\n**Requirement:**\n\n* Previous experience in a medical centre or healthcare facility preferred.\n* Relevant experience in financial analysis.\n\nInterested candidates may share their CV\n\nWork Location: In person",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Firstcity Medical Center",
+      "title": "Financial Analyst",
+      "location": "Abu Dhabi, AZ, United Arab Emirates",
+      "url": "https://ae.indeed.com/viewjob?jk=5a3b6f31c3de8753",
+      "direct_url": "",
+      "company_url": "https://ae.indeed.com/cmp/Firstcity-Medical-Center",
+      "date_posted": "2026-12-22",
+      "description": "**WE ARE HIRING – FINANCIAL ANALYST**\n\n**Pure Care Medical Centre** is looking for a Financial Analyst on a **Temporary / Part-Time** basis.\n\n**Requirement:**\n\n* Previous experience in a medical centre or healthcare facility preferred.\n* Relevant experience in financial analysis.\n\nInterested candidates may share their CV\n\nWork Location: In person",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
