@@ -5203,3 +5203,4 @@
 {"job_count": 3, "run_attempt": "1", "run_id": "51220453559", "timestamp": "2026-12-23T01:39:56Z", "workflow": "indeed"}
 {"job_count": 3, "run_attempt": "1", "run_id": "51221349274", "timestamp": "2026-12-23T01:45:26Z", "workflow": "indeed"}
 {"job_count": 2, "run_attempt": "1", "run_id": "51280354987", "timestamp": "2026-12-23T07:53:07Z", "workflow": "indeed"}
+{"job_count": 0, "run_attempt": "1", "run_id": "51291009654", "timestamp": "2026-12-23T08:56:28Z", "workflow": "linkedin"}
