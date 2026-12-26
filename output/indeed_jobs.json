@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-26 01:33 UTC",
+  "scraped_at": "2026-12-26 01:46 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Corner Market",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Corner Market",
-      "title": "Real Estate Investment Analyst",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=0afa3bc6aba48e91",
-      "direct_url": "",
-      "company_url": "https://ae.indeed.com/cmp/Corner-Market-4",
-      "date_posted": "2026-12-26",
-      "description": "**(Job Purpose)**\n\nThe Real Estate Investment Analyst will evaluate potential real estate investment and development opportunities through financial modelling, feasibility studies, property valuation, market research and due diligence. The role will support management in making informed investment decisions across the company's own property portfolio and client/investor transactions, with a particular focus on commercial real estate.\n\n**(Key Responsibilities)**\n\n* Prepare detailed financial feasibility studies for commercial property acquisitions and development opportunities.\n\n* Develop financial models to assess investment returns, cash flows, operating expenses, financing costs and exit scenarios.\n\n* Calculate and analyse ROI, IRR, NPV, rental yields, capitalisation rates and payback periods.\n\n* Conduct property valuation analysis using comparable transactions, rental comparables, income capitalisation and discounted cash flow methodologies.\n\n* Research Dubai and UAE real estate markets, including property prices, rental rates, market trends, vacancy and demand.\n\n* Review property documents, lease agreements, rent rolls, service charges and operating expenses as part of investment due diligence.\n\n* Coordinate with brokers, valuers, legal advisers, Finance, technical consultants and the Acquisitions team to verify property information.\n\n* Conduct or coordinate property inspections and assess factors that may affect property value, costs or investment returns.\n\n* Identify and evaluate financial, commercial, operational and market risks associated with investment opportunities.\n\n* Prepare investment reports, feasibility summaries, presentations and recommendations for management and investors.\n\n* Monitor acquired property performance against initial investment assumptions.\n\n* Maintain an organised database of property comparables, investment opportunities, financial models and market research.\n\n**(Qualifications & Experience)**\n\n* Bachelor's degree in Finance, Economics, Real Estate, Accounting, Business Administration or a related field.\n\n* 3–5 years of relevant experience in real estate investment analysis, financial analysis, property valuation or feasibility assessment.\n\n* Practical exposure to commercial real estate is strongly preferred.\n\n* Experience preparing financial models and investment feasibility reports.\n\n* Good understanding of Dubai/UAE property markets and investment practices.\n\n**(Technical Skills)**\n\n* Advanced Microsoft Excel and financial modelling.\n\n* Strong knowledge of ROI, IRR, NPV, DCF, rental yields and property valuation.\n\n* Market research and comparable property analysis.\n\n* Investment reporting and PowerPoint presentations. • Argus Enterprise and Power BI would be advantageous.\n\n**(Preferred Qualifications)**\n\n* CFA, CAIA, RICS-related qualification or relevant real estate/finance certification.\n\n* Experience in a real estate investment firm, developer, valuation consultancy, private equity firm or family office.\n\n* Experience analysing income-producing commercial properties.\n\n**(Key Competencies)**\n\n* Strong analytical and numerical ability.\n\n* Commercial and investment-oriented thinking.\n\n* Accuracy and attention to detail.\n\n* Critical thinking and problem-solving.\n\n* Effective written and verbal communication.\n\n* Ability to present complex financial findings clearly.\n\n* Professional judgement and confidentiality.\n\n**(Compensation & Benefits)**\n\n**Proposed Monthly Salary:**\n\nAED 12,000–18,000, depending on qualifications, experience and technical capability. Additional benefits and employment arrangements will be provided in accordance with company policy and applicable UAE employment requirements.\n\nPay: AED12,000.00 - AED18,000.00 per month\n\nExperience:\n\n* Real Estate Investment Analysis: 3 years (Preferred)\n\nWork Location: In person",
-      "salary": "$12k–$18k/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "AED",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
