@@ -5259,3 +5259,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "52471814806", "timestamp": "2026-12-29T07:26:11Z", "workflow": "linkedin"}
 {"job_count": 1, "run_attempt": "1", "run_id": "52474189963", "timestamp": "2026-12-29T07:36:45Z", "workflow": "indeed"}
 {"job_count": 1, "run_attempt": "1", "run_id": "52474720760", "timestamp": "2026-12-29T07:40:39Z", "workflow": "indeed"}
+{"job_count": 0, "run_attempt": "1", "run_id": "52621360309", "timestamp": "2026-12-29T21:55:06Z", "workflow": "linkedin"}
