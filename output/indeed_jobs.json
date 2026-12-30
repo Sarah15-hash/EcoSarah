@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29 21:55 UTC",
+  "scraped_at": "2026-12-30 02:57 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Mehar Properties",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Mehar Properties",
-      "title": "Portfolio Manager",
-      "location": "Dubai, DU, United Arab Emirates",
-      "url": "https://ae.indeed.com/viewjob?jk=9de915bac27eae4d",
-      "direct_url": "",
-      "company_url": "",
-      "date_posted": "2026-12-29",
-      "description": "**WE ARE HIRING! | REAL ESTATE COMPANY – TECOM, DUBAI**\n\nWe are looking for motivated, experienced, and result-oriented professionals to join our growing real estate team in Dubai.\n\n**1. Commercial Experts | Area Specialists | Secondary Sales & Leasing Specialists**\n\n* Relevant experience in the real estate industry.\n* Strong knowledge of the Dubai property market.\n* Excellent communication and negotiation skills.\n* Strong attention to detail and organizational skills.\n\n**Salary: Negotiable + Commission**\n\n**2. Telesales Executives**\n\n* Excellent communication and telephone handling skills.\n* Previous experience in telesales or real estate is mandatory.\n* Knowledge of property listings and major real estate portals is an advantage.\n* Target-driven with strong follow-up skills.\n\n**Salary: Fixed Salary + Commission**\n\n**Location:** TECOM/BARSHA HEIGHT Dubai\n\n**Interested candidates are welcome to DM their updated CVs.**\n\nJoin our growing team and take the next step in your real estate career!\n\nPay: AED3,500.00 - AED5,000.00 per month\n\nWork Location: In person",
-      "salary": "$3500–$5000/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "AED",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
